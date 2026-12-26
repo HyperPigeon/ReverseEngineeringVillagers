@@ -3,26 +3,21 @@
   "id": "reverseengineeringvillagers",
   "version": "${version}",
   "name": "ReverseEngineeringVillagers",
-  "description": "A plugin that adds loyal, guard golems to Minecraft. ",
+  "description": "A mod that gives villagers the ability to reverse engineer specific items.",
   "authors": [],
   "contact": {},
   "license": "MIT",
   "icon": "assets/reverseengineeringvillagers/icon.png",
   "environment": "*",
   "entrypoints": {
-    "fabric-datagen": [
-      "net.hyper_pigeon.reverseengineeringvillagers.client.ReverseengineeringvillagersDataGenerator"
-    ],
-    "client": [
-      "net.hyper_pigeon.reverseengineeringvillagers.client.ReverseengineeringvillagersClient"
-    ],
     "main": [
-      "net.hyper_pigeon.reverseengineeringvillagers.Reverseengineeringvillagers"
+      "net.hyper_pigeon.reverseengineeringvillagers.ReverseEngineeringVillagers"
     ]
   },
   "mixins": [
     "reverseengineeringvillagers.mixins.json"
   ],
+  "accessWidener": "reverseengineeringvillagers.accesswidener",
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",

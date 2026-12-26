@@ -4,6 +4,8 @@
   "package": "net.hyper_pigeon.reverseengineeringvillagers.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "VillagerGoalPackagesMixin",
+    "VillagerMixin"
   ],
   "client": [
   ],

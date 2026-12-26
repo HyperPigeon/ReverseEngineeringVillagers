@@ -1,4 +1,6 @@
 {
   "reverseengineeringvillagers.cannot_currently_reverse_engineer_more_items": "This villager cannot reverse engineer any more items until they gain more experience.",
-  "reverseengineeringvillagers.cannot_reverse_engineer_anymore_items": "This villager cannot reverse engineer any more items."
+  "reverseengineeringvillagers.cannot_reverse_engineer_anymore_items": "This villager cannot reverse engineer any more items.",
+  "reverseengineeringvillagers.has_already_reverse_engineered_this_item": "This villager has already reversed engineered this item.",
+  "reverseengineeringvillagers.busy": "This villager is busy."
 }
