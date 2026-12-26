@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#minecraft:villager_plantable_seeds",
+    "#minecraft:chicken_food",
+    "minecraft:nether_wart",
+    "minecraft:cocoa_beans",
+    {
+      "id": "#c:seeds",
+      "required": false
+    }
+  ]
+}
